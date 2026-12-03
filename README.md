@@ -147,6 +147,14 @@ GraspNet submodule is the cross-module check. `testB-300` fixes the
 downstream-module and query inputs, isolating the interface change from
 downstream capacity.
 
+## Supplementary experiments
+
+The [supplement](supplement/README.md) documents the matched controls on
+RoboRefIt, the directional mask-disagreement analysis, the OCID-VLG and
+synthetic checks, and the GraspGenX adapter study. It includes per-sample
+measurements, paired intervals, analysis recipes, and results that limit
+the original uncertainty claim.
+
 ## License
 
 MIT License. See [`LICENSE`](LICENSE).
